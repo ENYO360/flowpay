@@ -1,18 +1,20 @@
+import { Link } from "react-router-dom";
 import Container from "./Container";
 import Button from "./Button";
+import Logo from "../../assets/images/flowpay-logo.png";
 
 export default function Navbar() {
   return (
     <nav className="absolute w-full top-6 z-50">
       <Container>
-        <div className="bg-white/20 backdrop-blur-md rounded-full px-6 py-3 flex justify-between items-center">
-          <h1 className="text-white font-bold text-lg">FlowPay</h1>
+        <div className="bg-white/50 backdrop-blur-md rounded-full px-8 py-2 flex justify-between items-center">
+          <img src={Logo} alt="flopay logo" className="w-20" />
 
           <div className="hidden md:flex gap-6 text-white items-center">
-            <a href="#">Home</a>
-            <a href="#">About</a>
-            <a href="#">Support</a>
-            <a href="#">Log in</a>
+            <Link className="hover:text-accentt" to="/">Home</Link>
+            <Link className="hover:text-accentt" to="/">About</Link>
+            <Link className="hover:text-accentt" to="/">Support</Link>
+            <Link className="hover:text-accentt" to="/">Log in</Link>
             <Button>Get Started</Button>
           </div>
         </div>
