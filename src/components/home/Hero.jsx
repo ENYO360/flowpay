@@ -7,13 +7,13 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-[#0A1C4E] text-white pt-40 pb-32 text-center">
 
       {/* 🔥 Radial Glow (Top Right) */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_85%_20%,rgba(168,85,247,0.55),transparent_45%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(circle_at_90%_35%,rgba(198,85,80,0.55),transparent_45%)]" />
 
       {/* 🌫 Abstract Background Image */}
       <img
         src={heroBg}
         alt=""
-        className="absolute inset-0 w-3/4 object-cover opacity-40 pointer-events-none"
+        className="absolute top-96 left-44 rotate-180 scale-x-[-1] inset-0 w-3/4 object-cover opacity-40 pointer-events-none"
       />
 
       {/* Optional Bottom Fade (Smooth Edge) */}

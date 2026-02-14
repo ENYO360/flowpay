@@ -12,10 +12,12 @@ export default function Navbar() {
 
           <div className="hidden md:flex gap-6 text-white items-center">
             <Link className="hover:text-accentt" to="/">Home</Link>
-            <Link className="hover:text-accentt" to="/">About</Link>
-            <Link className="hover:text-accentt" to="/">Support</Link>
-            <Link className="hover:text-accentt" to="/">Log in</Link>
-            <Button>Get Started</Button>
+            <Link className="hover:text-accentt" to="/about">About</Link>
+            <Link className="hover:text-accentt" to="/contact">Support</Link>
+            <Link className="hover:text-accentt" to="/login">Log in</Link>
+            <Link to="/signup">
+              <Button onClick={() => window.location.href = '/signup'}>Get Started</Button>
+            </Link>
           </div>
         </div>
       </Container>
